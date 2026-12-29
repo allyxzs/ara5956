@@ -1,0 +1,10 @@
+name: ara5956
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beekeeping & Pollinators Organizer — Record of honey harvest and frame inspection (ARA 5956, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5956:
+    main: src/main.cr
