@@ -1,0 +1,33 @@
+{
+ "n": 5956,
+ "name": "Beekeeping & Pollinators Organizer",
+ "function": "Record of honey harvest and frame inspection",
+ "palette": "#ff70a6",
+ "layout": "barn",
+ "port": 59560,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  28.5,
+  4.07,
+  23.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (hive tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 L92 36 V74 L60 102 L28 74 V36 Z\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 55 h64 M44 36 v38 M76 36 v38\" stroke=\"#ff70a6\" stroke-width=\"4\"/></svg>"
+}
